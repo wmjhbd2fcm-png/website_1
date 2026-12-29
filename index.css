@@ -1,0 +1,425 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+:root {
+    --green: #3b5d50;
+    --yellow: #f9bf29;
+    --light: #eff2f1;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #2f2f2f;
+    overflow-x: hidden;
+
+}
+
+.container1 {
+    background: var(--green);
+}
+
+/* navbar */
+.navbar {
+    background: var(--green);
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    font-size: 35px;
+    font-weight: 800;
+    color: white;
+}
+
+.navbar-brand span {
+    color: yellow;
+}
+
+.nav-link {
+    color: whitesmoke;
+    margin-left: 18px;
+    font-weight: 600;
+    transition: 1s;
+
+}
+
+.nav-link.active {
+    color: white;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+    text-decoration-color: yellow;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 10px;
+}
+
+.nav-icons {
+    color: white;
+    font-size: 23px;
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+
+/* container */
+.hero {
+    background: var(--green);
+    padding: 60px 0 100px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: whitesmoke;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.btn {
+    border-radius: 30px;
+    padding: 13px 28px;
+    font-weight: 600;
+}
+
+.btn-yellow {
+    background: var(--yellow);
+    color: black;
+}
+
+.btn-yellow:hover {
+    background: white;
+}
+
+
+.img1 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.img1:hover {
+    transform: translateY(-1rem);
+    scale: 1.1;
+}
+
+.card1:hover::after {
+    content: "+";
+    color: red;
+    margin-left: 50%;
+    font-size: 20px;
+}
+
+/* WHY CHOOSE US */
+
+.why {
+    background: whitesmoke;
+}
+
+.why-img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.feature {
+    padding: 20px;
+}
+
+.feature i {
+    font-size: 30px;
+    color: var(--green);
+}
+
+.feature h5 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+/* POPULAR PRODUCTS */
+
+.popular {
+    background: white;
+}
+
+.popular-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.popular-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    background: var(--light);
+    border-radius: 15px;
+}
+
+.popular-card h5 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.popular-card p {
+    color: #777;
+    font-size: 13px;
+}
+
+.popular-card a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+}
+
+/* TESTIMONIAL */
+
+.testimonial {
+    background: var(--light);
+}
+
+.review {
+    max-width: 750px;
+    margin: 30px auto;
+    color: #777;
+    line-height: 2;
+    font-size: 18px;
+}
+
+.user-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* BLOG */
+
+.blog {
+    background: white;
+}
+
+.blog a {
+    color: #222;
+    font-weight: 600;
+}
+
+.blog img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: .4s;
+}
+
+.blog img:hover {
+    transform: scale(1.02);
+}
+
+.blog h5 {
+    font-weight: 700;
+}
+
+.blog p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* chatgpt changes started */
+
+.card1 {
+    position: relative;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Background animation */
+.card1::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 0%;
+    background: #dce8e5;
+    border-radius: 10px;
+    z-index: -1;
+    transition: height 0.4s ease;
+    
+}
+
+/* Only when hovering the image */
+.card1:has(.img1:hover)::before {
+    height: 60%;
+}
+/* chatgpt changes ended */
+
+/* footer */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.footer-section {
+    padding: 80px 0 40px;
+    background: #ffffff;
+    position: relative;
+}
+
+/* Newsletter */
+
+.newsletter {
+    margin-bottom: 85px;
+}
+
+.newsletter h5 {
+    color: #3b5d50;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.newsletter h5 i {
+    color: #bfc5c2;
+    margin-right: 5px;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 18px;
+}
+
+.newsletter-form input {
+    width: 280px;
+    height: 59px;
+    border: 1px solid #d5d5d5;
+    border-radius: 12px;
+    padding: 15px;
+    outline: none;
+    font-size: 16px;
+}
+
+.newsletter-form input:focus {
+    border-color: #3b5d50;
+}
+
+.newsletter-form button {
+    width: 92px;
+    height: 59px;
+    border: none;
+    border-radius: 12px;
+    background: #3b5d50;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.newsletter-form button:hover {
+    background: #314d42;
+}
+
+/* Chair Image */
+
+.footer-chair {
+    width: 100%;
+    max-width: 400px;
+    position: absolute;
+    top: -40px;
+    right: 20px;
+}
+
+/* Footer Content */
+
+.footer-content {
+    margin-bottom: 75px;
+}
+
+.footer-logo {
+    font-size: 38px;
+    color: #3b5d50;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.footer-description {
+    color: #777;
+    font-size: 16px;
+    line-height: 2.05;
+    max-width: 450px;
+}
+
+/* Social Links */
+
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.social-links a {
+    width: 47px;
+    height: 47px;
+    border-radius: 50%;
+    background: #dce5e3;
+    color: #3b5d50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #3b5d50;
+    color: white;
+}
+
+/* Footer Links */
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin-top: 70px;
+}
+
+.footer-links li {
+    margin-bottom: 23px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #3b5d50;
+}
+
+
